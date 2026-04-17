@@ -1,6 +1,6 @@
-# Restaurant API
+# Restaurant APP
 
-Here is my proposed solution for Paidy's Restaurant API assignment. It includes a REST API server and a CLI client, both built in Rust using `axum` and `tokio`. 
+Here is my proposed solution for Paidy's Restaurant APP/API assignment. It includes a REST API server and a CLI client, both built in Rust using `axum` and `tokio`. 
 
 ## Cargo version
 
